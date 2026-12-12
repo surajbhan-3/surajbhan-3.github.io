@@ -5,10 +5,10 @@ import webinarPlatformImg from "../assets/projects/webinar-platform.jpg";
 import metaAutomationImg from "../assets/projects/meta-automation.jpg";
 import hire48Img from "../assets/projects/hire48.jpg";
 import kryzenInfoImg from "../assets/projects/kryzen-info.jpg";
-import homedecorImg from "../assets/homedecor.png";
-import missminuteImg from "../assets/missminute.png";
-import designdecorImg from "../assets/designdecor.png";
-import netflixCloneImg from "../assets/netflix-clone.png";
+import homedecorImg from "../assets/homedecor.jpg";
+import missminuteImg from "../assets/missminute.jpg";
+import designdecorImg from "../assets/designdecor.jpg";
+import netflixCloneImg from "../assets/netflix-clone.jpg";
 
 export const projects = [
   {

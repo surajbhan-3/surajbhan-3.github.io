@@ -10,7 +10,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d build --no-history"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.0.0",
